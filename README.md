@@ -1,4 +1,10 @@
-\# CS50’s Introduction to Artificial Intelligence with Python
+\## Certificate
+
+I completed **CS50’s Introduction to Artificial Intelligence with Python** by Harvard University.
+
+Verified certificate earned through edX.
+
+# CS50’s Introduction to Artificial Intelligence with Python
 
 
 
