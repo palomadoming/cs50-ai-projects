@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# attention diagrams
+*.png
+
+# traffic dataset
+traffic/gtsrb/
+
+# other datasets
+shopping/shopping.csv
+pagerank/corpus*/
+degrees/large/
+degrees/small/
+crossword/data/
